@@ -6,8 +6,8 @@ class TrafficSignalManager:
             return "Orange"
         elif 0 < timer <= 90:
             return "Red"
-        else:
-            return "Invalid"
+        return "Invalid"
+
 
 obj = TrafficSignalManager()
 
