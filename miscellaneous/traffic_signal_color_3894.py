@@ -4,7 +4,7 @@ class TrafficSignalManager:
             return "Green"
         elif timer == 30:
             return "Orange"
-        elif 0 < timer <= 90:
+        elif 30 < timer <= 90:
             return "Red"
         return "Invalid"
 
